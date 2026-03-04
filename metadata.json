@@ -1,0 +1,8 @@
+
+{
+  "name": "Manogyna's AI Portfolio",
+  "description": "A stunning, AI-powered portfolio for K. Sai Manogyna featuring an interactive AI voice tour with humorous technical commentary.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
